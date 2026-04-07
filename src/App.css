@@ -1,0 +1,72 @@
+/* App.css */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Code+Pro:wght@400;700&display=swap');
+@import './theme.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-background);
+  font-family: var(--font-body);
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: var(--space-xl) var(--space-lg);
+}
+
+/* ===== CABEÇALHO DO PAINEL ===== */
+.header {
+  text-align: center;
+  margin-bottom: var(--space-xl);
+  padding-bottom: var(--space-lg);
+  border-bottom: 1px solid #2d4a35;
+}
+
+.headerLabel {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--color-jungle);
+  margin-bottom: var(--space-sm);
+}
+
+.headerTitle {
+  font-family: var(--font-display);
+  font-size: 2.8rem;
+  color: #e8f5e9;
+  line-height: 1.1;
+}
+
+.headerSubtitle {
+  font-size: 0.85rem;
+  color: #7aad85;
+  margin-top: var(--space-sm);
+  letter-spacing: 0.04em;
+}
+
+/* ===== GRID DE CARDS ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-lg);
+}
+
+/* ===== RODAPÉ ===== */
+.footer {
+  text-align: center;
+  margin-top: var(--space-xl);
+  padding-top: var(--space-lg);
+  border-top: 1px solid #2d4a35;
+  font-size: 0.75rem;
+  color: #3d6645;
+  letter-spacing: 0.06em;
+}

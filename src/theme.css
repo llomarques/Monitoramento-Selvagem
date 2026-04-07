@@ -1,0 +1,33 @@
+
+:root {
+  
+  --color-background: #0a1a0f;
+  --color-surface: #112318;
+  --color-surface-alt: #0f1f15;
+
+  
+  --color-jungle: #2d7a3a;
+
+  
+  --color-danger: #c0392b;
+
+  --color-safe: #1a7f6e;
+
+
+
+
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Source Code Pro', monospace;
+
+ 
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+
+  --radius-card: 12px;
+  --radius-badge: 6px;
+
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.5);
+  --transition: 0.25s ease;
+}

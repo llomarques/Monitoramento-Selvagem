@@ -1,0 +1,93 @@
+/* AnimalCard.module.css */
+
+.card {
+  background-color: #162c1d;
+  border: 1px solid #2d4a35;
+  border-radius: var(--radius-card);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-card);
+  transition: transform var(--transition), box-shadow var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background-color: var(--color-jungle);
+  border-radius: var(--radius-card) 0 0 var(--radius-card);
+  transition: background-color var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+}
+
+.animalName {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: #e8f5e9;
+  margin: 0 0 var(--space-sm) 0;
+  letter-spacing: 0.02em;
+}
+
+.species {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  color: #7aad85;
+  font-style: italic;
+  margin: 0 0 var(--space-md) 0;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.divider {
+  border: none;
+  height: 1px;
+  background: linear-gradient(to right, #2d4a35, transparent);
+  margin: var(--space-md) 0;
+}
+
+/* === CLASSE DE PERIGO (usa variável global --color-danger) === */
+.statusDanger {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-danger);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  background-color: rgba(192, 57, 43, 0.12);
+  border: 1px solid rgba(192, 57, 43, 0.35);
+  border-radius: var(--radius-badge);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* === CLASSE DE SEGURANÇA (usa variável global --color-safe) === */
+.statusSafe {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-safe);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  background-color: rgba(26, 127, 110, 0.12);
+  border: 1px solid rgba(26, 127, 110, 0.35);
+  border-radius: var(--radius-badge);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Borda lateral vermelha quando perigoso */
+.card.dangerCard::before {
+  background-color: var(--color-danger);
+}
